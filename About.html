@@ -1,280 +1,454 @@
+
 <!doctype html>
 <html>
 <head>
 <meta charset="UTF-8">
 <title>Home</title>
-	
-	
-	<style>
-	
-		
-body {
-   background-color:#FFE6AE;
-    height: 1000px;   
-	margin: 0px;
-	
-}		
-		
-	
 
-nav{
-	display:flex;
-	justify-content:space-between;
-	font-size: 20px;
-	gap:10px;
-			
-		
-		}
-		
-		nav a{
-			padding: 10px;
-					  font-family: "Cabin", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
-		}
-		
-				header {
-  position: sticky;
-  top: 0;
- 
-  background: #f04830;
-		
-			overflow: auto;
-			padding: 30px;
-					
-					
+<style>
+
+body {
+  background-color: #FFE6AE;
+  height: 1000px;
+  margin: 0px;
 }
 
+nav {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  gap: 10px;
+}
+
+nav a {
+  padding: 10px;
+  font-family: "Cabin", sans-serif;
+  font-weight: 400;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: #f04830;
+  overflow: auto;
+  padding: 30px;
+}
 
 button {
-	margin-left: 100px;
+  margin-left: 100px;
   padding: 17px 40px;
   border-radius: 50px;
   cursor: pointer;
   border: 0;
-  background-color:#FFE6AE;
+  background-color: #FFE6AE;
   box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
   font-size: 20px;
   transition: all 0.5s ease;
-	  font-family: "Cabin", sans-serif;
-  font-optical-sizing: auto;
+  font-family: "Cabin", sans-serif;
   font-weight: 600;
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
 }
+
 button:hover {
   letter-spacing: 3px;
   background-color: #67926E;
-  color: hsl(0, 0%, 100%);
-  
+  color: white;
 }
 
 button:active {
   letter-spacing: 3px;
-  background-color:#67926E;
-  color: hsl(0, 0%, 100%);
- 
+  background-color: #67926E;
+  color: white;
   transform: translateY(10px);
   transition: 100ms;
 }
 
-	#title{ margin-top: 50px;
-			margin-left: auto;
-			margin-right: auto;
-			
-			
-		
-		}
-		
-		h1{
-			font-size: 150px;
-			color: #f04830;
-			margin-left: auto;
-			margin-right: auto;
-			text-align: center;
-				 font-family: "Major Mono Display", monospace;
+#title {
+  margin-top: 50px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+h1 {
+  font-size: 150px;
+  color: #f04830;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  font-family: "Major Mono Display", monospace;
   font-weight: 400;
-  font-style: normal;
-		}
-		
-		h2{
-			font-size: 30px; 
-				 font-family: "Major Mono Display", monospace;
+}
+
+h2 {
+  font-size: 30px;
+  font-family: "Major Mono Display", monospace;
   font-weight: 800;
-  font-style: normal;
-			
-			
-		}	
-main{
-	display:flex;
-	justify-content:flex-start;
-	gap:30px;
-	margin-top:10px;
-	
-	padding: 50px;
-	margin-bottom: -250px
 }
 
-.about{
-    margin-top: 300px;  
-    width: 950px;
-    margin-left: auto;
-    margin-right: auto;
-    font-size: 20px;
-	text-align: justify;
-
-    display: flex;
-    align-items: flex-start;
-    gap: 30px;
-	
+main {
+  display: flex;
+  justify-content: flex-start;
+  gap: 30px;
+  margin-top: 10px;
+  padding: 50px;
+  margin-bottom: -250px;
 }
 
-.about-img{
-  
-    width: 300px;
-    height: auto;
-    margin-top: 50px;
+.about {
+  margin-top: 300px;
+  width: 950px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 20px;
+  text-align: justify;
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
 }
 
-
-.state{
-    margin-top: 0px;
-    width: 930px;
-    margin-left: 170px;
-    margin-right: auto;
-    font-size: 20px;
-	text-align: justify;
-	
-    clear: both;
-	
+.about-img {
+  width: 300px;
+  height: auto;
+  margin-top: 50px;
 }
-		.about-text{
-			
-			justify-content: center;
-			text-align: justify;
-			
-		}
-		
-		
-			
-			
-			
-			
 
-	a:link {
-	color: #FFE6AE;
-	text-decoration: none;
+.state {
+  margin-top: 0px;
+  width: 930px;
+  margin-left: 170px;
+  margin-right: auto;
+  font-size: 20px;
+  text-align: justify;
+  clear: both;
 }
+
+.about-text {
+  justify-content: center;
+  text-align: justify;
+}
+
+a:link {
+  color: #FFE6AE;
+  text-decoration: none;
+}
+
 a:visited {
-	text-decoration: none;
-	color: #FFE6AE;
+  text-decoration: none;
+  color: #FFE6AE;
 }
+
 a:hover {
-	text-decoration: none;
-	color: #67926E;
+  text-decoration: none;
+  color: #67926E;
 }
+
 a:active {
-	text-decoration: none;
-	color: #FFE6AE;
+  text-decoration: none;
+  color: #FFE6AE;
 }
-		.logo{font-family:'Playfair Display',serif;
-			font-size: 25px;
-			color: #FFE6AE;
-		}
-.logo span{color:#67926E}
-		
-		p{
-			
-			  font-family: "Cabin", sans-serif;
-  font-optical-sizing: auto;
- 
-			font-size:25px;
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
-		}
-	
 
-	</style>
-		 <link rel="preconnect" href="https://fonts.googleapis.com">
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  color: #FFE6AE;
+}
+
+.logo span {
+  color: #67926E;
+}
+
+p {
+  font-family: "Cabin", sans-serif;
+  font-size: 25px;
+  font-variation-settings: "wdth" 100;
+}
+
+/* CONTACT FORM */
+
+.contact-section {
+  display: none;
+  width: 100%;
+  max-width: 40rem;
+  margin-left: 100px;
+  margin-top: 40px;
+  margin-bottom: 80px;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+}
+
+.contact-section.active {
+  display: block;
+}
+
+.contact-title {
+  font-size: 30px;
+  font-family: "Major Mono Display", monospace;
+}
+
+.contact-description {
+  font-family: "Cabin", sans-serif;
+  font-size: 18px;
+  color: #555;
+}
+
+.form-group-container {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  margin-bottom: 0.5rem;
+  font-family: "Cabin", sans-serif;
+}
+
+.form-input,
+.form-textarea {
+  padding: 0.5rem;
+  border: 1px solid #e5e7eb;
+  height: 2.5rem;
+  width: 100%;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  box-sizing: border-box;
+}
+
+.form-input:focus-visible,
+.form-textarea:focus-visible {
+  outline: 2px solid #67926E;
+  outline-offset: 2px;
+}
+
+.form-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-submit {
+  width: 100%;
+  margin-left: 0;
+  margin-top: 1.2rem;
+  background-color: #3124ca;
+  color: white;
+  padding: 13px 5px;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  border: none;
+}
+
+.form-submit:hover {
+  background-color: #67926E;
+}
+
+.form-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.contact-success {
+  display: none;
+  font-family: "Cabin", sans-serif;
+  font-size: 16px;
+  color: green;
+}
+
+</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:slnt,CRSV,ELSH@-8,1,49.8&family=Cabin:ital,wght@0,400..700;1,400..700&family=Major+Mono+Display&display=swap" rel="stylesheet">
-</head>
-	
-	
-			
 
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:slnt,CRSV,ELSH@-8,1,49.8&family=Cabin:ital,wght@0,400..700;1,400..700&family=Major+Mono+Display&display=swap" rel="stylesheet">
+
+</head>
 
 <body>
+
 <header>
 <nav>
-  <div class="logo"><a href="Homepage.html">
-	  Eman<span>.</span>K
-	  
-	  </a></div>
- 		
+
+  <div class="logo">
+    <a href="Homepage.html">
+      Eman<span>.</span>K
+    </a>
+  </div>
+
   <div>
     <a href="Homepage.html">Home</a>
-   
     <a href="About.html">About</a>
   </div>
-	
-	
-</nav>
-	</header>
-	<div class="state">
-		<h2> about</h2>
-				
-				<p>
-					 Eman Khalid is an Upstate New York based artist who aspires to work in graphic design.
-Eman is currently studying digital media at Hudson Valley Community College where she is
-refining her skills in photography and photoshop. Eman is interested in using both
-traditional and digital art process and combining in her personal art.
-Eman creates digital illustrations using tools like Photoshop and Illustrator and she likes to
-experiment with various materials and textures to add on to her works and incorporate it in
-her digital art works. Outside of art she is interested in gardening and birdwatching.
-Spending time outside allows her to take break and inspire her for future works by
-observing patterns.
-In the future, Eman wants to create illustrations that combines nature with her work. She is
-interested in incorporating the motifs in her work. She hopes to continue to develop her
-digital skills.
-				
-				</p>
-	<br>
 
-	
-	
+</nav>
+</header>
+
+<div class="state">
+
+  <h2>about</h2>
+
+  <p>
+    Eman Khalid is an Upstate New York based artist who aspires to work in graphic design.
+    Eman is currently studying digital media at Hudson Valley Community College where she is
+    refining her skills in photography and photoshop. Eman is interested in using both
+    traditional and digital art process and combining in her personal art.
+    Eman creates digital illustrations using tools like Photoshop and Illustrator and she likes to
+    experiment with various materials and textures to add on to her works and incorporate it in
+    her digital art works. Outside of art she is interested in gardening and birdwatching.
+    Spending time outside allows her to take break and inspire her for future works by
+    observing patterns.
+    In the future, Eman wants to create illustrations that combines nature with her work. She is
+    interested in incorporating the motifs in her work. She hopes to continue to develop her
+    digital skills.
+  </p>
+
+  <br>
+
 </div>
 
-	
-	
-	<main>
+<main>
+
+  <div>
+
+    <a href="Eman_Khalid_Resume copy.png" download="Eman_Khalid_Resume copy.png">
+      <button type="button">Download Resume</button>
+    </a>
+
+    <button id="contactBtn" type="button">Get in Touch</button>
+
+    <section class="contact-section" id="contactSection">
+
+      <h2 class="contact-title">get in touch</h2>
+
+      <p class="contact-description">
+        Have a question or want to work together? Send me a message!
+      </p>
+
+      <form id="contactForm">
+
+        <input type="hidden" name="access_key" value="1dba1be8-440e-4962-bb83-ca33380c77d7">
+
+        <input type="hidden" name="subject" value="New Portfolio Contact">
+
+        <input type="hidden" name="from_name" value="Portfolio Website">
+
+        <div class="form-group-container">
+
+          <div class="form-group">
+            <label for="name" class="form-label">Name</label>
+            <input id="name" name="name" class="form-input"
+            placeholder="Your name" type="text" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">Email</label>
+            <input id="email" name="email" class="form-input"
+            placeholder="Your email" type="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-textarea" id="message"
+            name="message" placeholder="Your message" required></textarea>
+          </div>
+
+        </div>
+
+        <button class="form-submit" type="submit">
+          Send Message
+        </button>
+
+        <p class="contact-success" id="contactSuccess"></p>
+
+      </form>
+
+    </section>
+
+  </div>
+
+</main>
+
+<footer>
+</footer>
+
+<script>
+
+// OPEN AND CLOSE CONTACT FORM
+
+var contactBtn = document.getElementById("contactBtn");
+var contactSection = document.getElementById("contactSection");
+
+contactBtn.onclick = function() {
+
+  contactSection.classList.toggle("active");
+
+  if (contactSection.classList.contains("active")) {
+    contactBtn.textContent = "Close Form";
+  } else {
+    contactBtn.textContent = "Get in Touch";
+  }
+
+};
 
 
+// SEND CONTACT FORM
 
-		
-<a href="Eman_Khalid_Resume copy.png" download="Eman_Khalid_Resume copy.png">
-	<button>Download Resume</button> </a>
-		
+document.getElementById("contactForm").onsubmit = async function(event) {
 
-	
-	</main>
-	
-	
-	
-	
-	
-	<footer>
-	
-	
-	
-	</footer>
-		
+  event.preventDefault();
+
+  var form = this;
+  var button = form.querySelector(".form-submit");
+  var success = document.getElementById("contactSuccess");
+
+  button.textContent = "Sending...";
+  button.disabled = true;
+
+  success.style.display = "none";
+
+  try {
+
+    var response = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      body: new FormData(form)
+    });
+
+    var result = await response.json();
+
+    if (result.success) {
+
+      success.textContent = "Your message has been sent successfully!";
+      success.style.color = "green";
+      success.style.display = "block";
+
+      form.reset();
+
+      button.textContent = "Message Sent!";
+
+    } else {
+
+      throw new Error("Submission failed");
+
+    }
+
+  } catch (error) {
+
+    success.textContent = "Something went wrong. Please try again.";
+    success.style.color = "red";
+    success.style.display = "block";
+
+    button.textContent = "Send Message";
+
+  }
+
+  button.disabled = false;
+
+};
+
+</script>
+
 </body>
 </html>
